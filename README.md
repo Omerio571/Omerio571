@@ -9,13 +9,13 @@ Currently studying **Software Engineering at Ontario Tech University** and explo
 
 **what i've been building**
 
-🎮 **[Hollow Core](https://www.linkedin.com/posts/omersertkan_gamedevelopment-cpp-raylib-activity-7531541036444262400-jo_l)** — Developing a 3D automation game with custom engine systems, focusing on rendering, architecture and performance.
+**[Hollow Core](https://www.linkedin.com/posts/omersertkan_gamedevelopment-cpp-raylib-activity-7531541036444262400-jo_l)** — Developing a 3D automation game with custom engine systems, focusing on rendering, architecture and performance.
 
-⚙️ **[EasierCpp](https://github.com/Omerio571/EasierCpp)** — Making C++ development easier by automating project setup, builds and execution.
+**[EasierCpp](https://github.com/Omerio571/EasierCpp)** — Making C++ development easier by automating project setup, builds and execution.
 
-🎨 **[PixelForge Studio](https://github.com/Omerio571/PixelForgeStudio)** — Transforming 3D models into stylized pixel art and spritesheets.
+**[PixelForge Studio](https://github.com/Omerio571/PixelForgeStudio)** — Transforming 3D models into stylized pixel art and spritesheets.
 
-🔧 **[OpenEmu Handheld](https://github.com/Omerio571/OpenEmu-Handheld-Controller)** — Exploring electronics, mechanical design and hardware prototyping.
+**[OpenEmu Handheld](https://github.com/Omerio571/OpenEmu-Handheld-Controller)** — Exploring electronics, mechanical design and hardware prototyping.
 
 ---
 
@@ -29,9 +29,3 @@ Currently studying **Software Engineering at Ontario Tech University** and explo
 ![Git](https://img.shields.io/badge/Git-34566b?style=flat-square&logo=git&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-34566b?style=flat-square&logo=blender&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-34566b?style=flat-square&logo=arduino&logoColor=white)
-
----
-
-**my philosophy**
-
-*Software can be written in countless ways. The real challenge is making it easier for users without introducing unnecessary complexity.*
