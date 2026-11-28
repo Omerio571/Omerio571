@@ -1,5 +1,5 @@
 
-<h2 align="center">Hey, I'm Omer</h2>
+<h2 align="center">Hey, I'm CubeKio</h2>
 
 I enjoy building software that is efficient, modular and simple to use. I'm particularly interested in understanding how things work under the hood.
 
