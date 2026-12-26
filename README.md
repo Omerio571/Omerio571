@@ -9,7 +9,7 @@ Currently studying **Software Engineering at Ontario Tech University** and explo
 
 **what i've been building**
 
-**[Holocore](https://www.linkedin.com/posts/omersertkan_gamedevelopment-cpp-raylib-activity-7531541036444262400-jo_l)** — Developing a 3D automation game with custom engine systems, focusing on rendering, architecture and performance.
+**[Holocore](https://www.linkedin.com/feed/update/urn:li:activity:7539557892287455234/)** — Developing a 3D automation game with custom engine systems, focusing on rendering, architecture and performance.
 
 **[EasierCpp](https://github.com/Omerio571/EasierCpp)** — Making C++ development easier by automating project setup, builds and execution.
 
